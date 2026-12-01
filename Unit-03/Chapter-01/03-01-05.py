@@ -1,0 +1,12 @@
+num1 = float(input())
+num2 = float(input())
+num3 = float(input())
+num4 = float(input())
+num5 = float(input())
+num6 = float(input())
+num7 = float(input())
+num8 = float(input())
+num9 = float(input())
+num10 = float(input())
+
+print((num1 + num2 + num3 + num4 + num5 + num6 + num7 + num8 + num9 + num10)/10)
