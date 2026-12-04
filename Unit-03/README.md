@@ -9,7 +9,7 @@ Each row links to the problem statement. IDs follow `Unit-Chapter-Question`.
 | Problem                            | Title              |
 | ---------------------------------- | ------------------ |
 | [03-01-01](Chapter-01/03-01-01.md) | Rocket Launch      |
-| [03-01-02](Chapter-01/03-01-02.md) | A Girl Has No Name       |
+| [03-01-02](Chapter-01/03-01-02.md) | A Girl Has No Name |
 | [03-01-03](Chapter-01/03-01-03.md) | Infinite Questions |
 | [03-01-04](Chapter-01/03-01-04.md) | Kill Switch        |
 | [03-01-05](Chapter-01/03-01-05.md) | Average of the 10  |
@@ -37,7 +37,7 @@ Each row links to the problem statement. IDs follow `Unit-Chapter-Question`.
 | [03-03-07](Chapter-03/03-03-07.md) | 101 Pyramid (hard) |
 =======
 | Problem                            | Title                |
-| ---------------------------------- | ------------------   |
+| ---------------------------------- | -------------------- |
 | [03-03-01](Chapter-03/03-03-01.md) | Meow Meow            |
 | [03-03-02](Chapter-03/03-03-02.md) | Luna's Leaps         |
 | [03-03-03](Chapter-03/03-03-03.md) | Happy Holidays       |
@@ -56,8 +56,9 @@ Each row links to the problem statement. IDs follow `Unit-Chapter-Question`.
 >>>>>>> upstream/main
 
 ## Chapter 4 - `for` loops and strings
+
 | Problem                            | Title                       |
-| ---------------------------------- | ------------------          |
+| ---------------------------------- | --------------------------- |
 | [03-04-01](Chapter-04/03-04-01.md) | Print All String Characters |
 | [03-04-02](Chapter-04/03-04-02.md) | Print Characters No Spaces  |
 | [03-04-03](Chapter-04/03-04-03.md) | Every Other Character       |
@@ -73,14 +74,15 @@ Each row links to the problem statement. IDs follow `Unit-Chapter-Question`.
 
 ## Chapter 6 - Nested loops
 
-| Problem                            | Title                     |
-| ---------------------------------- | ------------------------- |
-| [03-06-01](Chapter-06/03-06-01.md) | Asterisk Rectangle (easy) |
-| [03-06-02](Chapter-06/03-06-02.md) | Multiplication Table      |
-| [03-06-03](Chapter-06/03-06-03.md) | Number Triangle (easy)    |
-| [03-06-04](Chapter-06/03-06-04.md) | Prime Numbers Looped      |
-| [03-06-05](Chapter-06/03-06-05.md) | Number Triangle (hard)    |
-| [03-06-06](Chapter-06/03-06-06.md) | Asterisk Rectangle (hard) |
+| Problem                            | Title                       |
+| ---------------------------------- | --------------------------- |
+| [03-06-01](Chapter-06/03-06-01.md) | Asterisk Rectangle (easy)   |
+| [03-06-02](Chapter-06/03-06-02.md) | Multiplication Table        |
+| [03-06-03](Chapter-06/03-06-03.md) | Number Triangle (easy)      |
+| [03-06-04](Chapter-06/03-06-04.md) | Prime Numbers Looped        |
+| [03-06-05](Chapter-06/03-06-05.md) | Number Triangle (hard)      |
+| [03-06-06](Chapter-06/03-06-06.md) | Asterisk Rectangle (hard)   |
+| [03-06-07](Chapter-06/03-06-07.md) | Multiplication Table (Hard) |
 
 ## Chapter 7 - Looping over strings: ciphers
 
