@@ -13,6 +13,3 @@ root.attributes("-topmost", True)            # keep it in front
 # --- End of setup code ---
 
 # --- Enter your code here ---
-
-
-
